@@ -1,2 +1,2 @@
 # Matrix-Operation-Toolkit
-Matrix Calculation
+Matrix Calculation and operations 
